@@ -4,6 +4,7 @@ import Quickshell.Io
 import Quickshell.Wayland
 import Quickshell.Hyprland
 import qs.Commons
+import qs.Commons as Commons
 
 // Omalava service plugin for omarchy-shell.
 //
@@ -91,12 +92,12 @@ Item {
   })
 
   readonly property var themePalette: ({
-    bgTop:    Qt.darker(Color.background, 1.6),
-    bgBottom: Qt.lighter(Color.background, 1.9),
-    edge:     Qt.lighter(Color.accent, 1.45),
-    core:     Qt.darker(Color.accent, 1.25),
-    hot:      Qt.lighter(Color.accent, 1.8),
-    glow:     Color.accent
+    bgTop:    Qt.darker(Commons.Color.background, 1.6),
+    bgBottom: Qt.lighter(Commons.Color.background, 1.9),
+    edge:     Qt.lighter(Commons.Color.accent, 1.45),
+    core:     Qt.darker(Commons.Color.accent, 1.25),
+    hot:      Qt.lighter(Commons.Color.accent, 1.8),
+    glow:     Commons.Color.accent
   })
 
   function safePalette(v, fallback) {

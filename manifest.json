@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "nosignal.omalava",
   "name": "Omalava",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Gavin Nugent",
   "license": "MIT",
   "description": "A live liquid-motion-lamp wallpaper for omarchy-shell, generated on the fly: wax warms on the heater, climbs out of the pool in columns, necks, breaks, rises, cools and sinks back. A metaball field drawn by a GPU shader and moved by a small physics simulation seeded fresh every start, so it never loops. Follows your Omarchy theme or one of six palettes, one lamp per monitor, freezes under fullscreen windows. Bar widget, or: omarchy-shell omalava <on|off|toggle|...>",
